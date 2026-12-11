@@ -2,7 +2,7 @@
   height: 24px;
   width: 24px;
   display: block;
-  background-image: url(../images/icons/icon_burger.svg);
+  background-image: url(../images/Icons/icon_burger.svg);
   background-size: cover;
 
   @include hover(transform, scale(1.2));
@@ -13,18 +13,18 @@
   }
 
   &--phone {
-    background-image: url(../images/icons/Icon_phone.svg);
+    background-image: url(../images/Icons/Icon_phone.svg);
   }
 
   &--burger {
-    background-image: url(../images/icons/icon_burger.svg);
+    background-image: url(../images/Icons/icon_burger.svg);
 
     &:hover {
-      background-image: url(../images/icons/icon_burger_menu_hover.svg);
+      background-image: url(../images/Icons/icon_burger_menu_hover.svg);
     }
   }
 
   &--close {
-    background-image: url(../images/icons/icon_close.svg);
+    background-image: url(../images/Icons/icon_close.svg);
   }
 }
