@@ -1,0 +1,126 @@
+.contacts {
+  &__content {
+    @include page-grid;
+
+    row-gap: 16px;
+  }
+
+  &__form {
+    display: grid;
+    row-gap: 16px;
+    grid-column: 1 / -1;
+
+    @include on-desktop {
+      grid-column: 1 / 6;
+    }
+  }
+
+  &__input {
+    font-family: 'Space Mono', sans-serif;
+    grid-column: 1 / -1;
+    resize: none;
+    padding-left: 16px;
+
+    @include on-desktop {
+      grid-column: 1 / 6;
+    }
+
+    background-color: #f8f8fa;
+    border-radius: 8px;
+    border: 1px solid #f8f8fa;
+    transition-duration: 500ms;
+
+    &::placeholder {
+      color: #7e7e83;
+    }
+
+    &:focus {
+      outline: 1px solid $main-color;
+
+      &::placeholder {
+        color: $main-color;
+      }
+    }
+
+    &:hover {
+      border: 1px solid #d5d7de;
+      &::placeholder {
+        color: $main-color;
+      }
+    }
+
+    &--small {
+      height: 48px;
+    }
+
+    &--large {
+      height: 148px;
+      margin-bottom: 16px;
+    }
+
+    &--message {
+      padding: 16px 14px;
+    }
+  }
+
+  &__button {
+    @include button-style;
+
+    font-style: Bold;
+    font-size: $main-font-size;
+    font-weight: 700;
+    line-height: 27px;
+    grid-column: 1 / -1;
+
+    @include on-tablet {
+      margin-bottom: 16px;
+    }
+
+    @include on-desktop {
+      margin-bottom: 72px;
+      grid-column: 1 / 6;
+    }
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+
+    @include on-desktop {
+      grid-column: 7 / 12;
+      grid-row: 1 / 5;
+    }
+  }
+
+  &__paragraph {
+    margin: 0;
+    padding: 0;
+    font-family: 'Space Mono', sans-serif;
+    font-weight: $main-font-weight;
+    font-size: $main-font-size;
+    line-height: $main-line-height;
+    color: #191919;
+    margin-bottom: 64px;
+
+    @include on-tablet {
+      margin-bottom: 120px;
+    }
+
+    @include on-desktop {
+      margin-bottom: 0;
+    }
+  }
+
+  &__link {
+    margin: 0;
+    font-family: 'Space Mono', sans-serif;
+    font-weight: $main-font-weight;
+    font-size: $main-font-size;
+    line-height: $main-line-height;
+    text-decoration: none;
+    color: #191919;
+    margin-bottom: 24px;
+  }
+}

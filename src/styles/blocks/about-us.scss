@@ -1,0 +1,34 @@
+.about-us {
+  @include page-grid;
+
+  &__title {
+    grid-column: 1 / -1;
+
+    @include on-tablet {
+      grid-column: 1 / 4;
+    }
+
+    @include on-desktop {
+      grid-column: span 5;
+    }
+  }
+
+  &__content {
+    font-family: 'Space Mono', sans-serif;
+    font-weight: $main-font-weight;
+    font-size: $main-font-size;
+    line-height: $main-line-height;
+    padding-bottom: 104px;
+
+    grid-column: 1 / -1;
+
+    @include on-tablet {
+      grid-column: 4 / 7;
+      padding-bottom: 120px;
+    }
+
+    @include on-desktop {
+      grid-column: 7 / -1;
+    }
+  }
+}
